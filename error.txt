@@ -1,0 +1,131 @@
+Unable to resolve "./vendor/react-native-vector-icons/lib/icon-button" from "node_modules\@expo\vector-icons\build\createIconSet.js"      
+  3 | import { Text, PixelRatio, } from 'react-native';
+  4 | import createIconSet from './vendor/react-native-vector-icons/lib/create-icon-set';
+> 5 | import createIconButtonComponent from './vendor/react-native-vector-icons/lib/icon-button';
+    |                                        ^
+  6 | export { DEFAULT_ICON_COLOR, DEFAULT_ICON_SIZE, } from './vendor/react-native-vector-icons/lib/create-icon-set';
+  7 | export default function (glyphMap, fontName, expoAssetId, fontStyle) {
+  8 |     const font = { [fontName]: expoAssetId };
+
+Import stack:
+
+ node_modules\@expo\vector-icons\build\createIconSet.js
+ | import "./vendor/react-native-vector-icons/lib/icon-button"       
+
+ node_modules\@expo\vector-icons\build\MaterialCommunityIcons.js     
+ | import "./createIconSet"
+
+ node_modules\@expo\vector-icons\MaterialCommunityIcons.js
+ | import "./build/MaterialCommunityIcons"
+
+ node_modules\react-native-paper\src\components\MaterialCommunityIcon.tsx
+ | import "@expo/vector-icons/MaterialCommunityIcons"
+
+ node_modules\react-native-paper\src\core\PaperProvider.tsx
+ | import "../components/MaterialCommunityIcon"
+
+ node_modules\react-native-paper\src\index.tsx
+ | import "./core/PaperProvider"
+
+ src\screens\Admin\AdminScreen.jsx
+ | import "react-native-paper"
+
+
+ | import "./src/screens/Admin/AdminScreen"
+
+ ERROR  [Error: UnableToResolveError Unable to resolve module ./vendor/react-native-vector-icons/lib/icon-button from D:\Belajar\Belajar React\Web Atlet\Web-Atlet\AtletMobile\node_modules\@expo\vector-icons\build\createIconSet.js:
+
+None of these files exist:
+  * node_modules\@expo\vector-icons\build\vendor\react-native-vector-icons\lib\icon-button(.android.ts|.native.ts|.ts|.android.tsx|.native.tsx|.tsx|.android.mjs|.native.mjs|.mjs|.android.js|.native.js|.js|.android.jsx|.native.jsx|.jsx|.android.json|.native.json|.json|.android.cjs|.native.cjs|.cjs|.android.scss|.native.scss|.scss|.android.sass|.native.sass|.sass|.android.css|.native.css|.css)
+  * node_modules\@expo\vector-icons\build\vendor\react-native-vector-icons\lib\icon-button
+  3 | import { Text, PixelRatio, } from 'react-native';
+  4 | import createIconSet from './vendor/react-native-vector-icons/lib/create-icon-set';
+> 5 | import createIconButtonComponent from './vendor/react-native-vector-icons/lib/icon-button';
+    |                                        ^
+  6 | export { DEFAULT_ICON_COLOR, DEFAULT_ICON_SIZE, } from './vendor/react-native-vector-icons/lib/create-icon-set';
+  7 | export default function (glyphMap, fontName, expoAssetId, fontStyle) {
+  8 |     const font = { [fontName]: expoAssetId };]
+Unable to resolve "./vendor/react-native-vector-icons/lib/icon-button" from "node_modules\@expo\vector-icons\build\createIconSet.js"      
+  3 | import { Text, PixelRatio, } from 'react-native';
+  4 | import createIconSet from './vendor/react-native-vector-icons/lib/create-icon-set';
+> 5 | import createIconButtonComponent from './vendor/react-native-vector-icons/lib/icon-button';
+    |                                        ^
+  6 | export { DEFAULT_ICON_COLOR, DEFAULT_ICON_SIZE, } from './vendor/react-native-vector-icons/lib/create-icon-set';
+  7 | export default function (glyphMap, fontName, expoAssetId, fontStyle) {
+  8 |     const font = { [fontName]: expoAssetId };
+
+Import stack:
+
+ node_modules\@expo\vector-icons\build\createIconSet.js
+ | import "./vendor/react-native-vector-icons/lib/icon-button"       
+
+ node_modules\@expo\vector-icons\build\MaterialCommunityIcons.js     
+ | import "./createIconSet"
+
+ node_modules\@expo\vector-icons\MaterialCommunityIcons.js
+ | import "./build/MaterialCommunityIcons"
+
+ node_modules\react-native-paper\src\components\MaterialCommunityIcon.tsx
+ | import "@expo/vector-icons/MaterialCommunityIcons"
+
+ node_modules\react-native-paper\src\core\PaperProvider.tsx
+ | import "../components/MaterialCommunityIcon"
+
+ node_modules\react-native-paper\src\index.tsx
+ | import "./core/PaperProvider"
+
+ src\screens\Admin\AdminScreen.jsx
+ | import "react-native-paper"
+
+
+ | import "./src/screens/Admin/AdminScreen"
+
+ ERROR  [Error: UnableToResolveError Unable to resolve module ./vendor/react-native-vector-icons/lib/icon-button from D:\Belajar\Belajar React\Web Atlet\Web-Atlet\AtletMobile\node_modules\@expo\vector-icons\build\createIconSet.js:
+
+None of these files exist:
+  * node_modules\@expo\vector-icons\build\vendor\react-native-vector-icons\lib\icon-button(.android.ts|.native.ts|.ts|.android.tsx|.native.tsx|.tsx|.android.mjs|.native.mjs|.mjs|.android.js|.native.js|.js|.android.jsx|.native.jsx|.jsx|.android.json|.native.json|.json|.android.cjs|.native.cjs|.cjs|.android.scss|.native.scss|.scss|.android.sass|.native.sass|.sass|.android.css|.native.css|.css)
+  * node_modules\@expo\vector-icons\build\vendor\react-native-vector-icons\lib\icon-button
+  3 | import { Text, PixelRatio, } from 'react-native';
+  4 | import createIconSet from './vendor/react-native-vector-icons/lib/create-icon-set';
+> 5 | import createIconButtonComponent from './vendor/react-native-vector-icons/lib/icon-button';
+    |                                        ^
+  6 | export { DEFAULT_ICON_COLOR, DEFAULT_ICON_SIZE, } from './vendor/react-native-vector-icons/lib/create-icon-set';
+  7 | export default function (glyphMap, fontName, expoAssetId, fontStyle) {
+  8 |     const font = { [fontName]: expoAssetId };]
+› Reloading apps
+Android Bundling failed 972ms index.js (1 module)
+Unable to resolve "./vendor/react-native-vector-icons/lib/icon-button" from "node_modules\@expo\vector-icons\build\createIconSet.js"      
+  3 | import { Text, PixelRatio, } from 'react-native';
+  4 | import createIconSet from './vendor/react-native-vector-icons/lib/create-icon-set';
+> 5 | import createIconButtonComponent from './vendor/react-native-vector-icons/lib/icon-button';
+    |                                        ^
+  6 | export { DEFAULT_ICON_COLOR, DEFAULT_ICON_SIZE, } from './vendor/react-native-vector-icons/lib/create-icon-set';
+  7 | export default function (glyphMap, fontName, expoAssetId, fontStyle) {
+  8 |     const font = { [fontName]: expoAssetId };
+
+Import stack:
+
+ node_modules\@expo\vector-icons\build\createIconSet.js
+ | import "./vendor/react-native-vector-icons/lib/icon-button"       
+
+ node_modules\@expo\vector-icons\build\MaterialCommunityIcons.js     
+ | import "./createIconSet"
+
+ node_modules\@expo\vector-icons\MaterialCommunityIcons.js
+ | import "./build/MaterialCommunityIcons"
+
+ node_modules\react-native-paper\src\components\MaterialCommunityIcon.tsx
+ | import "@expo/vector-icons/MaterialCommunityIcons"
+
+ node_modules\react-native-paper\src\core\PaperProvider.tsx
+ | import "../components/MaterialCommunityIcon"
+
+ node_modules\react-native-paper\src\index.tsx
+ | import "./core/PaperProvider"
+
+ src\screens\Admin\AdminScreen.jsx
+ | import "react-native-paper"
+
+
+ | import "./src/screens/Admin/AdminScreen"
+
